@@ -1,0 +1,14 @@
+[project]
+name = "qeml-drift-transfer"
+version = "1.0.0"
+description = "Analysis code for 'Drift and cross-device transfer of a quantum feature map on two 156-qubit processors'"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy", "scipy", "scikit-learn", "torch", "torchvision", "matplotlib"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["qdt"]
